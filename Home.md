@@ -14,4 +14,14 @@ The In-Loop part of ILEMT comes from the goal of supporting easy integration int
 
 Aside from the engineering effort to create an open design with much better noise/speed tradeoff than existing trackers, ILEMT also has a research aim reduce the position errors caused by metal objects near the workspace. We are using a unique dual-frequency approach where each source axis emits two carriers with a wide frequency separation, near 300 Hz and 10 kHz. The high carrier provides high measurement speed, while the low carrier experiences significantly different interference from metal. We have already demonstrated that we can compensate eddy current interference from highly conductive metal (aluminum, copper) by combining the high and low rate measurements. Ferromagnetic metals (steel) will require a different approach because the ferromagnetic effects increase at the low carrier frequency. 
 
-The reference hardware design is performance optimized, not cost-optimized, but it would not be too difficult to create a more cost-optimized version by using cheaper ADCs, etc. Also, our source and sensor coil designs are aimed at measurement distance of 150-200 mm, but the measurement distance can be increased to the meter range by using larger source coils.
+## The Reference Design
+The product of the ILEMT project will be a production ready reference design, including both fully open hardware designs and all necessary software.  The reference hardware design is optimized for performance and flexibility, not cost. We expect that with single-unit distributor pricing, the BOM will cost $1000, plus $300 per sensor input.
+It would not be too difficult to create a more cost-optimized version by using cheaper ADCs, opamps, etc.
+
+When the design is ready we will crowd-fund a small production run.  This is likely to be a kit of the PC boards (fully assembled and tested), without any enclosure.  We will price this at about 2x BOM, so about $3000 to $5000, depending on the the number of channels and other options.
+
+It's the nature of magnetic trackers that you want to have a variety of source and sensor coil types which are adapted to particular applications.  Larger sources and sensors permit longer working distances require.  Our source and sensor coil designs are aimed at measurement distance of 150-200 mm, but the measurement distance can be increased to the meter range by using larger coils.  Off-the-shelf RFID antenna coils are quite inexpensive, and can be used for both sensor coils and some smaller sources.  We will look into getting source coils custom wound. 
+
+The mechanical constraints of size and mounting also vary.  ILEMT supports arbitrary arrangements of the three source and sensor coils, which gives considerable packaging flexibility.  
+
+
