@@ -16,9 +16,7 @@ Aside from the engineering effort to create an open design with much better nois
 
 ## The Reference Design
 The product of the ILEMT project will be a production ready reference design, including both fully open hardware designs and all necessary software.  The reference hardware design is optimized for performance and flexibility, not cost. We expect that with single-unit distributor pricing, the BOM will cost $1000, plus $300 per sensor input.
-It would not be too difficult to create a more cost-optimized version by using cheaper ADCs, opamps, etc.
-
-When the design is ready we will crowd-fund a small production run.  This is likely to be a kit of the PC boards (fully assembled and tested), without any enclosure.  We will price this at about 2x BOM, so about $3000 to $5000, depending on the the number of channels and other options.
+It would not be too difficult to create a more cost-optimized version by using cheaper ADCs, opamps, etc.  When the design is ready we will crowd-fund a small production run.
 
 It's the nature of magnetic trackers that you want to have a variety of source and sensor coil types which are adapted to particular applications.  Larger sources and sensors permit longer working distances require.  Our source and sensor coil designs are aimed at measurement distance of 150-200 mm, but the measurement distance can be increased to the meter range by using larger coils.  Off-the-shelf RFID antenna coils are quite inexpensive, and can be used for both sensor coils and some smaller sources.  We will look into getting source coils custom wound. 
 
