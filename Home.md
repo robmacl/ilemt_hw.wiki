@@ -2,6 +2,8 @@
 
 The In-Loop Electro-Magnetic Tracker is a project to develop an open design for an electromagnetic position tracker.  While we are developing this for use in robotic microsurgery, ILEMT-based designs should be useful for a wider range of purposes such as virtual reality and biomedical measurements. All source code and hardware designs are publicly available for reuse (CC_BY). This is a research project funded by the US National Institute of Health.
 
+Twitter: https://twitter.com/ILEMT2
+
 ## Repositories
 * https://github.com/robmacl/ilemt_hw: Hardware design files, mainly Kicad.  Also my notebook and some spice simulations.
 * https://github.com/robmacl/ilemt_fpga: Verilog FPGA code and Xilinx Vivado project. This can be built using the free Vivado version.
