@@ -4,8 +4,8 @@ The In-Loop Electro-Magnetic Tracker is a project to develop an open design for 
 
 ## Repositories
 * https://github.com/robmacl/ilemt_hw: Hardware design files, mainly Kicad.  Also my notebook and some spice simulations.
-* [https://github.com/robmacl/ilemt_fpga]: Verilog FPGA code and Xilinx Vivado project. This can be built using the free Vivado version.
-* [https://github.com/robmacl/ilemt]: Labview code for signal processing and visualization, Matlab code for calibration.
+* https://github.com/robmacl/ilemt_fpga: Verilog FPGA code and Xilinx Vivado project. This can be built using the free Vivado version.
+* https://github.com/robmacl/ilemt: Labview code for signal processing and visualization, Matlab code for calibration.
 
 ## What is an Electro-Magnetic Tracker?
 Motion trackers measure the position (XYZ) and orientation (roll, pitch, yaw) of a sensor. Like motion capture systems, they are often used to measure human motion, but the emphasis is on precise measurements of one or a few sensors at a smaller scale. You can think of a position tracker as a portable coordinate system, with a fixed part that defines the coordinate system, and moving parts (sensors) that are tracked.
